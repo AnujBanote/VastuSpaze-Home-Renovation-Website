@@ -1,5 +1,8 @@
 # 🏡 VastuSpaze – Home Renovation Website
 
+## 😁Live Here
+https://vastuspaze-react01.netlify.app/
+
 A modern, fully responsive React web application for showcasing home renovation and interior design services.  
 Built with **React**, **Tailwind CSS**, and **Remix Icons**, this website features smooth transitions, dynamic components, and a clean, minimal UI.
 
@@ -142,7 +145,7 @@ This creates an optimized production build in the `/dist` folder, which you can 
 
 **Anuj Banote**  
 💼 GitHub: [github.com/AnujBanote](https://github.com/Anujbanote)  
-✉️ Email: your.email@example.com  
+✉️ Email: banoteanuj999@gmail.com  
 📍 Built with ❤️ using React & Tailwind CSS
 
 ---
